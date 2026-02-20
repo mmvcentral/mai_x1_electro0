@@ -1,0 +1,29 @@
+
+
+[Info]
+name ="Ultimate Mai Shiranui"
+displayname ="Mai Shiranui"
+versiondate =9,11,2024
+mugenversion =1.0
+author ="ELECTR0"
+;localcoord = 427,240
+pal.defaults =1,2,3,4,5,6
+
+[Files]
+sprite =Ultimate_Mai_Shiranui.sff
+anim =Ultimate_Mai_Shiranui.air
+sound =Ultimate_Mai_Shiranui.snd
+cmd =Ultimate_Mai_Shiranui.cmd
+cns =Ultimate_Mai_Shiranui.cns
+stcommon =common1.cns
+st =Ultimate_Mai_Shiranui.cns
+pal1=Mai.act
+pal2=Blue.act
+pal3=Purple.act
+pal4=Pink.act
+pal5=Black.act
+pal6=Yellow.act
+
+[Arcade]
+intro.storyboard =
+ending.storyboard =
